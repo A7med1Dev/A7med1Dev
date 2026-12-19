@@ -22,14 +22,14 @@
 
 ## About
 
-Full stack developer with **4+ years** building production-grade web applications for clients across Egypt, Saudi Arabia, the UK, and Palestine. I specialize in the complete arc — API design, database schema, and the last animation curve.
+Full stack developer with **5+ years** building production-grade web applications for clients across Egypt, Saudi Arabia, the UK, and Palestine. I specialize in the complete arc — API design, database schema, and the last animation curve.
 
 - **Frontend** — Next.js, React, Tailwind CSS, Framer Motion, GSAP
 - **Backend** — NestJS, Node.js, REST APIs, WebSockets
 - **Database** — MySQL, Prisma, TypeORM, Redis
 - **Tooling** — TypeScript, Git, Docker, Vercel, Linux
 
-Currently **open to new projects** for Q3 2025.
+Currently **open to new projects** — also available on [Upwork](https://www.upwork.com/freelancers/~013568aa980d190309).
 
 ---
 
@@ -73,15 +73,11 @@ Currently **open to new projects** for Q3 2025.
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=A7med1Dev&bg_color=0d1117&color=d4956a&line=d4956a&point=f5f3ef&area=true&area_color=d4956a&hide_border=true&custom_title=Contribution+Activity)
+![GitHub Streak](https://streak-stats.demolab.com/?user=A7med1Dev&theme=dark&background=0d1117&ring=d4956a&fire=d4956a&currStreakLabel=d4956a&sideLabels=c9d1d9&dates=8b949e&sideNums=f5f3ef&currStreakNum=f5f3ef&stroke=30363d&hide_border=true)
 
-</div>
+![Private client repos](https://img.shields.io/badge/Private%20client%20repos-80%2B-d4956a?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22)
 
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=A7med1Dev&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=d4956a&icon_color=d4956a&text_color=c9d1d9&ring_color=d4956a)
-&nbsp;&nbsp;
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=A7med1Dev&layout=compact&hide_border=true&bg_color=0d1117&title_color=d4956a&text_color=c9d1d9&langs_count=6)
+<sub>Most of my work lives in private client repositories, so public stats only show a small part of it. The contribution graph below includes private activity.</sub>
 
 </div>
 
